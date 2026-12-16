@@ -1,0 +1,607 @@
+{
+  "dados": {
+    "arquivo": "data/raw/personality.csv",
+    "resumo": {
+      "registros": 20000,
+      "colunas": 30,
+      "preditores": 29,
+      "classes": 3,
+      "nulos": 0,
+      "duplicados": 0,
+      "contagens": {
+        "Ambivert": 6573,
+        "Extrovert": 6857,
+        "Introvert": 6570
+      },
+      "taxas": {
+        "Ambivert": 0.32865,
+        "Extrovert": 0.34285,
+        "Introvert": 0.3285
+      }
+    },
+    "faixas": {
+      "minimo": 0.0,
+      "maximo": 10.0,
+      "media": 5.859029811928924,
+      "desvio_padrao": 2.085460442907376
+    },
+    "correlacoes": {
+      "pares": 406,
+      "pares_acima_0_5": 108,
+      "pares_acima_0_7": 2,
+      "maior_correlacao": 0.7062685669579458,
+      "maior_par": "party_liking × public_speaking_comfort"
+    },
+    "medias_por_classe": [
+      {
+        "variavel": "party_liking",
+        "Ambivert": 4.9835,
+        "Extrovert": 7.9612,
+        "Introvert": 2.048,
+        "amplitude": 5.9132
+      },
+      {
+        "variavel": "alone_time_preference",
+        "Ambivert": 5.4995,
+        "Extrovert": 3.0085,
+        "Introvert": 7.9629,
+        "amplitude": 4.9544
+      },
+      {
+        "variavel": "talkativeness",
+        "Ambivert": 5.5052,
+        "Extrovert": 7.9515,
+        "Introvert": 3.0152,
+        "amplitude": 4.9363
+      },
+      {
+        "variavel": "excitement_seeking",
+        "Ambivert": 5.5234,
+        "Extrovert": 7.9414,
+        "Introvert": 3.0157,
+        "amplitude": 4.9257
+      },
+      {
+        "variavel": "public_speaking_comfort",
+        "Ambivert": 5.4989,
+        "Extrovert": 7.9231,
+        "Introvert": 3.0096,
+        "amplitude": 4.9135
+      },
+      {
+        "variavel": "social_energy",
+        "Ambivert": 5.4872,
+        "Extrovert": 7.8998,
+        "Introvert": 3.0362,
+        "amplitude": 4.8636
+      },
+      {
+        "variavel": "adventurousness",
+        "Ambivert": 5.0195,
+        "Extrovert": 6.9817,
+        "Introvert": 3.0149,
+        "amplitude": 3.9668
+      },
+      {
+        "variavel": "group_comfort",
+        "Ambivert": 6.0024,
+        "Extrovert": 7.9573,
+        "Introvert": 3.9986,
+        "amplitude": 3.9587
+      },
+      {
+        "variavel": "reading_habit",
+        "Ambivert": 5.9986,
+        "Extrovert": 3.9826,
+        "Introvert": 7.9266,
+        "amplitude": 3.944
+      },
+      {
+        "variavel": "risk_taking",
+        "Ambivert": 4.9956,
+        "Extrovert": 6.9436,
+        "Introvert": 3.0122,
+        "amplitude": 3.9314
+      },
+      {
+        "variavel": "leadership",
+        "Ambivert": 6.022,
+        "Extrovert": 7.9409,
+        "Introvert": 4.0146,
+        "amplitude": 3.9263
+      },
+      {
+        "variavel": "deep_reflection",
+        "Ambivert": 6.0102,
+        "Extrovert": 4.0332,
+        "Introvert": 7.9167,
+        "amplitude": 3.8834
+      },
+      {
+        "variavel": "decision_speed",
+        "Ambivert": 5.5081,
+        "Extrovert": 7.0062,
+        "Introvert": 3.9691,
+        "amplitude": 3.0372
+      },
+      {
+        "variavel": "sports_interest",
+        "Ambivert": 5.4657,
+        "Extrovert": 6.9857,
+        "Introvert": 3.9609,
+        "amplitude": 3.0248
+      },
+      {
+        "variavel": "routine_preference",
+        "Ambivert": 5.4722,
+        "Extrovert": 3.9795,
+        "Introvert": 6.9718,
+        "amplitude": 2.9924
+      },
+      {
+        "variavel": "travel_desire",
+        "Ambivert": 5.4816,
+        "Extrovert": 6.9785,
+        "Introvert": 4.0025,
+        "amplitude": 2.976
+      },
+      {
+        "variavel": "spontaneity",
+        "Ambivert": 5.4605,
+        "Extrovert": 6.9576,
+        "Introvert": 4.0038,
+        "amplitude": 2.9538
+      },
+      {
+        "variavel": "online_social_usage",
+        "Ambivert": 6.4839,
+        "Extrovert": 7.9292,
+        "Introvert": 5.0202,
+        "amplitude": 2.909
+      },
+      {
+        "variavel": "work_style_collaborative",
+        "Ambivert": 6.4823,
+        "Extrovert": 7.9337,
+        "Introvert": 5.0274,
+        "amplitude": 2.9063
+      },
+      {
+        "variavel": "gadget_usage",
+        "Ambivert": 5.9904,
+        "Extrovert": 6.9897,
+        "Introvert": 4.9977,
+        "amplitude": 1.9921
+      },
+      {
+        "variavel": "organization",
+        "Ambivert": 5.988,
+        "Extrovert": 4.9929,
+        "Introvert": 6.9817,
+        "amplitude": 1.9888
+      },
+      {
+        "variavel": "planning",
+        "Ambivert": 6.0001,
+        "Extrovert": 5.0225,
+        "Introvert": 7.0001,
+        "amplitude": 1.9776
+      },
+      {
+        "variavel": "friendliness",
+        "Ambivert": 6.9893,
+        "Extrovert": 7.9271,
+        "Introvert": 5.9692,
+        "amplitude": 1.9578
+      },
+      {
+        "variavel": "listening_skill",
+        "Ambivert": 7.0015,
+        "Extrovert": 5.9999,
+        "Introvert": 7.9341,
+        "amplitude": 1.9341
+      },
+      {
+        "variavel": "empathy",
+        "Ambivert": 6.4931,
+        "Extrovert": 6.0035,
+        "Introvert": 6.974,
+        "amplitude": 0.9704
+      },
+      {
+        "variavel": "curiosity",
+        "Ambivert": 6.5026,
+        "Extrovert": 6.9745,
+        "Introvert": 6.0138,
+        "amplitude": 0.9607
+      },
+      {
+        "variavel": "emotional_stability",
+        "Ambivert": 5.99,
+        "Extrovert": 6.018,
+        "Introvert": 6.0394,
+        "amplitude": 0.0494
+      },
+      {
+        "variavel": "stress_handling",
+        "Ambivert": 5.9911,
+        "Extrovert": 5.9636,
+        "Introvert": 5.992,
+        "amplitude": 0.0284
+      },
+      {
+        "variavel": "creativity",
+        "Ambivert": 5.9954,
+        "Extrovert": 5.9994,
+        "Introvert": 5.9931,
+        "amplitude": 0.0063
+      }
+    ],
+    "etas_quadrado": {
+      "party_liking": 0.742815,
+      "alone_time_preference": 0.662365,
+      "public_speaking_comfort": 0.661945,
+      "talkativeness": 0.660439,
+      "excitement_seeking": 0.657104,
+      "social_energy": 0.651295,
+      "reading_habit": 0.554063,
+      "group_comfort": 0.553981,
+      "leadership": 0.550586,
+      "adventurousness": 0.543801,
+      "deep_reflection": 0.541354,
+      "risk_taking": 0.538456,
+      "sports_interest": 0.411448,
+      "decision_speed": 0.409408,
+      "routine_preference": 0.404263,
+      "travel_desire": 0.398138,
+      "online_social_usage": 0.397686,
+      "work_style_collaborative": 0.39685,
+      "spontaneity": 0.396069,
+      "gadget_usage": 0.234946,
+      "friendliness": 0.233434,
+      "listening_skill": 0.231344,
+      "organization": 0.230303,
+      "planning": 0.228376,
+      "empathy": 0.06708,
+      "curiosity": 0.065217,
+      "emotional_stability": 0.000181,
+      "stress_handling": 8e-05,
+      "creativity": 3e-06
+    }
+  },
+  "modelo": {
+    "algoritmo": "LGBMClassifier",
+    "objective": "multiclass",
+    "resultado": {
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_samples": 50,
+      "n_estimators": 300,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "acuracia": 0.997,
+      "acuracia_balanceada": 0.9970089798006733,
+      "f1_macro": 0.996991044460684,
+      "f1_weighted": 0.9970023099177144,
+      "precisao_macro": 0.9969821777796107,
+      "revocacao_macro": 0.9970089798006733,
+      "log_loss": 0.008394789961790302,
+      "roc_auc_macro": 0.999978334295912,
+      "pr_auc_macro": 0.9999560902202358,
+      "erros": 12,
+      "total": 4000
+    },
+    "busca_cv": {
+      "parametros_vencedores": {
+        "num_leaves": 63,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "f1_macro_cv": 0.9967902689757894,
+      "desvio_f1_macro_cv": 0.000745912582034663,
+      "candidatos_avaliados": 12,
+      "folds": 5,
+      "semente": 42
+    }
+  },
+  "avaliacao_teste": {
+    "metricas": {
+      "acuracia": 0.997,
+      "acuracia_balanceada": 0.9970089798006733,
+      "f1_macro": 0.996991044460684,
+      "f1_weighted": 0.9970023099177144,
+      "precisao_macro": 0.9969821777796107,
+      "revocacao_macro": 0.9970089798006733,
+      "log_loss": 0.008394789961790302,
+      "roc_auc_macro": 0.999978334295912,
+      "pr_auc_macro": 0.9999560902202358,
+      "erros": 12,
+      "total": 4000
+    },
+    "metricas_por_classe": [
+      {
+        "classe": "Ambivert",
+        "nome": "Ambivertido",
+        "suporte": 1315,
+        "previstos": 1323,
+        "tn": 2675,
+        "fp": 10,
+        "fn": 2,
+        "tp": 1313,
+        "precisao": 0.9924414210128496,
+        "revocacao": 0.9984790874524715,
+        "f1": 0.995451099317665,
+        "especificidade": 0.9962756052141527,
+        "roc_auc": 0.9999575164092869,
+        "pr_auc": 0.9999128432733186
+      },
+      {
+        "classe": "Extrovert",
+        "nome": "Extrovertido",
+        "suporte": 1371,
+        "previstos": 1367,
+        "tn": 2628,
+        "fp": 1,
+        "fn": 5,
+        "tp": 1366,
+        "precisao": 0.9992684711046086,
+        "revocacao": 0.9963530269876003,
+        "f1": 0.997808619430241,
+        "especificidade": 0.99961962723469,
+        "roc_auc": 0.9999927865121094,
+        "pr_auc": 0.999986180124279
+      },
+      {
+        "classe": "Introvert",
+        "nome": "Introvertido",
+        "suporte": 1314,
+        "previstos": 1310,
+        "tn": 2685,
+        "fp": 1,
+        "fn": 5,
+        "tp": 1309,
+        "precisao": 0.999236641221374,
+        "revocacao": 0.9961948249619482,
+        "f1": 0.9977134146341464,
+        "especificidade": 0.9996276991809382,
+        "roc_auc": 0.9999846999663399,
+        "pr_auc": 0.9999692472631097
+      }
+    ],
+    "matriz_confusao": [
+      [
+        1313,
+        1,
+        1
+      ],
+      [
+        5,
+        1366,
+        0
+      ],
+      [
+        5,
+        0,
+        1309
+      ]
+    ],
+    "baseline_prioritaria": {
+      "prioridades": {
+        "Ambivert": 0.328625,
+        "Extrovert": 0.342875,
+        "Introvert": 0.3285
+      },
+      "metricas": {
+        "acuracia": 0.34275,
+        "acuracia_balanceada": 0.3333333333333333,
+        "f1_macro": 0.17017315211320053,
+        "f1_weighted": 0.17498054366039845,
+        "precisao_macro": 0.11425,
+        "revocacao_macro": 0.3333333333333333,
+        "log_loss": 1.098413691813082,
+        "roc_auc_macro": 0.5,
+        "pr_auc_macro": 0.3333333333333333,
+        "erros": 2629,
+        "total": 4000
+      }
+    },
+    "baseline_logistica": {
+      "metricas": {
+        "acuracia": 0.99625,
+        "acuracia_balanceada": 0.9962276228347707,
+        "f1_macro": 0.9962186454822506,
+        "f1_weighted": 0.9962512479721346,
+        "precisao_macro": 0.9962109795407462,
+        "revocacao_macro": 0.9962276228347707,
+        "log_loss": 0.008660399621567096,
+        "roc_auc_macro": 0.9999782104273591,
+        "pr_auc_macro": 0.9999559404317185,
+        "erros": 15,
+        "total": 4000
+      }
+    }
+  },
+  "importancias": {
+    "lightgbm_gain": {
+      "party_liking": 0.4378139918215474,
+      "alone_time_preference": 0.11256799908123742,
+      "excitement_seeking": 0.08180404595534047,
+      "public_speaking_comfort": 0.07982733300144182,
+      "social_energy": 0.07977458899052069,
+      "talkativeness": 0.07614092274080103,
+      "reading_habit": 0.022916695162058253,
+      "leadership": 0.019623878654188583,
+      "deep_reflection": 0.017679848902926034,
+      "group_comfort": 0.017651192411206634,
+      "risk_taking": 0.017435623121150625,
+      "adventurousness": 0.014025383817645912,
+      "sports_interest": 0.003726690665584933,
+      "routine_preference": 0.0033443379149982982,
+      "decision_speed": 0.0033201328539910493,
+      "travel_desire": 0.0030236888490969365,
+      "work_style_collaborative": 0.0027862332245372234,
+      "online_social_usage": 0.0026929736365620903,
+      "spontaneity": 0.0017516964032453645,
+      "friendliness": 0.0004585682507045424,
+      "planning": 0.0004456082496022695,
+      "listening_skill": 0.0003621596358058481,
+      "gadget_usage": 0.00033142230121435684,
+      "organization": 0.0003304727564262868,
+      "curiosity": 9.061318506402097e-05,
+      "empathy": 6.0484579900302154e-05,
+      "creativity": 6.022036412934021e-06,
+      "stress_handling": 3.813533930225706e-06,
+      "emotional_stability": 3.578262858493977e-06
+    },
+    "permutacao": [
+      {
+        "variavel": "party_liking",
+        "macro_f1": 0.03037029804546878,
+        "desvio": 0.001235659399647569
+      },
+      {
+        "variavel": "talkativeness",
+        "macro_f1": 0.008148289443529943,
+        "desvio": 0.0010857250309076521
+      },
+      {
+        "variavel": "excitement_seeking",
+        "macro_f1": 0.007809554253496454,
+        "desvio": 0.0005715768279208675
+      },
+      {
+        "variavel": "public_speaking_comfort",
+        "macro_f1": 0.0063076911194942745,
+        "desvio": 0.0012034337998387086
+      },
+      {
+        "variavel": "alone_time_preference",
+        "macro_f1": 0.00621814212927283,
+        "desvio": 0.0006447970702120635
+      },
+      {
+        "variavel": "social_energy",
+        "macro_f1": 0.004413336969925718,
+        "desvio": 0.0008367107523699883
+      },
+      {
+        "variavel": "reading_habit",
+        "macro_f1": 0.0023443892662361023,
+        "desvio": 0.0010488875872946856
+      },
+      {
+        "variavel": "adventurousness",
+        "macro_f1": 0.0022127680501588644,
+        "desvio": 0.0007352560999695067
+      },
+      {
+        "variavel": "group_comfort",
+        "macro_f1": 0.0021064722871805496,
+        "desvio": 0.0003786153480579166
+      },
+      {
+        "variavel": "leadership",
+        "macro_f1": 0.0020629678162993547,
+        "desvio": 0.0004835539291463179
+      },
+      {
+        "variavel": "deep_reflection",
+        "macro_f1": 0.00180521678309713,
+        "desvio": 0.0006930707088693008
+      },
+      {
+        "variavel": "risk_taking",
+        "macro_f1": 0.0016910699948514906,
+        "desvio": 0.0005559227316151022
+      },
+      {
+        "variavel": "online_social_usage",
+        "macro_f1": 0.0009976888756158431,
+        "desvio": 0.0002752717874996559
+      },
+      {
+        "variavel": "sports_interest",
+        "macro_f1": 0.0008442006240881206,
+        "desvio": 0.00029886600753996985
+      },
+      {
+        "variavel": "decision_speed",
+        "macro_f1": 0.0007455582484068079,
+        "desvio": 0.0002734716392208368
+      },
+      {
+        "variavel": "travel_desire",
+        "macro_f1": 0.0005488002938113468,
+        "desvio": 0.0002946571387005573
+      },
+      {
+        "variavel": "work_style_collaborative",
+        "macro_f1": 0.0005467208985964423,
+        "desvio": 0.0004828662902975835
+      },
+      {
+        "variavel": "routine_preference",
+        "macro_f1": 0.0003996270869963903,
+        "desvio": 0.0002575664354143237
+      },
+      {
+        "variavel": "spontaneity",
+        "macro_f1": 0.0002995876952217813,
+        "desvio": 0.00018641983559191533
+      },
+      {
+        "variavel": "gadget_usage",
+        "macro_f1": 0.00020031987267925543,
+        "desvio": 0.0002911254423424333
+      },
+      {
+        "variavel": "organization",
+        "macro_f1": 0.0001023419817539617,
+        "desvio": 0.00012095669248407397
+      },
+      {
+        "variavel": "empathy",
+        "macro_f1": 5.494622706010421e-05,
+        "desvio": 9.908060114840466e-05
+      },
+      {
+        "variavel": "friendliness",
+        "macro_f1": 4.849510113345001e-05,
+        "desvio": 0.00018713846969965756
+      },
+      {
+        "variavel": "emotional_stability",
+        "macro_f1": 0.0,
+        "desvio": 0.0
+      },
+      {
+        "variavel": "creativity",
+        "macro_f1": 0.0,
+        "desvio": 0.0
+      },
+      {
+        "variavel": "stress_handling",
+        "macro_f1": 0.0,
+        "desvio": 0.0
+      },
+      {
+        "variavel": "curiosity",
+        "macro_f1": -9.911874628230067e-05,
+        "desvio": 0.00012139517616801187
+      },
+      {
+        "variavel": "listening_skill",
+        "macro_f1": -0.00020176470146393566,
+        "desvio": 0.00018795334825764333
+      },
+      {
+        "variavel": "planning",
+        "macro_f1": -0.0002536747120043925,
+        "desvio": 0.00022638596972802166
+      }
+    ]
+  },
+  "nota": "Dataset sintético de 20.000 perfis (médias específicas por classe + ruído normal). Acertos altos refletem a separação artificial das classes e não validam inferência de personalidade em pessoas reais. O limiar de decisão é argmax das probabilidades."
+}
